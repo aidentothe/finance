@@ -13,10 +13,10 @@ import { QueryProvider } from './providers/query-client'
 import { HydrationBoundary } from '@tanstack/react-query'
 
 export const meta: MetaFunction = () => {
-  const title = 'Finance | Adam Richard Turner'
+  const title = 'Finance | Aiden Huang'
   const description =
     'Track expenses, set budgets, and achieve your financial goals with our intuitive finance management application.'
-  const imageUrl = 'https://finance.adamrichardturner.dev/og-image.png'
+  const imageUrl = 'https://finance.aidentothe.dev/og-image.png'
 
   return [
     { title },
@@ -28,7 +28,7 @@ export const meta: MetaFunction = () => {
     },
 
     { property: 'og:type', content: 'website' },
-    { property: 'og:url', content: 'https://finance.adamrichardturner.dev' },
+    { property: 'og:url', content: 'https://finance.aidentothe.dev' },
     { property: 'og:title', content: title },
     { property: 'og:description', content: description },
     { property: 'og:image', content: imageUrl },
@@ -36,12 +36,12 @@ export const meta: MetaFunction = () => {
     { property: 'og:image:height', content: '630' },
 
     { name: 'twitter:card', content: 'summary_large_image' },
-    { name: 'twitter:url', content: 'https://finance.adamrichardturner.dev' },
+    { name: 'twitter:url', content: 'https://finance.aidentothe.dev' },
     { name: 'twitter:title', content: title },
     { name: 'twitter:description', content: description },
     { name: 'twitter:image', content: imageUrl },
     { name: 'twitter:image:alt', content: 'FinanceApp dashboard preview' },
-    { name: 'twitter:creator', content: '@devadam88' },
+    { name: 'twitter:creator', content: '@aidentothe' },
   ]
 }
 

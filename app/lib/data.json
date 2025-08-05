@@ -284,8 +284,8 @@
       "dueDay": 25
     },
     {
-      "avatar": "/assets/avatars/james-thompson.jpg",
-      "name": "James Thompson",
+      "avatar": "/assets/avatars/dexter-morgan.jpg",
+      "name": "Dexter Morgan",
       "category": "Entertainment",
       "date": "2025-04-06T15:45:38Z",
       "amount": -5.0,
@@ -344,32 +344,32 @@
       "dueDay": 3
     },
     {
-      "avatar": "/assets/avatars/william-harris.jpg",
-      "name": "William Harris",
+      "avatar": "/assets/avatars/debra-morgan.jpg",
+      "name": "Debra Morgan",
       "category": "Personal Care",
       "date": "2025-04-06T14:30:56Z",
       "amount": -10.0,
       "recurring": false
     },
     {
-      "avatar": "/assets/avatars/emma-richardson.jpg",
-      "name": "Emma Richardson",
+      "avatar": "/assets/avatars/rita-bennett.jpg",
+      "name": "Rita Bennett",
       "category": "General",
       "date": "2025-04-06T14:23:11Z",
       "amount": 75.5,
       "recurring": false
     },
     {
-      "avatar": "/assets/avatars/daniel-carter.jpg",
-      "name": "Daniel Carter",
+      "avatar": "/assets/avatars/arthur-mitchell.jpg",
+      "name": "Arthur Mitchell",
       "category": "General",
       "date": "2025-04-04T09:45:32Z",
       "amount": -42.3,
       "recurring": false
     },
     {
-      "avatar": "/assets/avatars/sun-park.jpg",
-      "name": "Sun Park",
+      "avatar": "/assets/avatars/angel-batista.jpg",
+      "name": "Angel Batista",
       "category": "General",
       "date": "2025-04-06T16:12:05Z",
       "amount": 120.0,
@@ -384,88 +384,88 @@
       "recurring": false
     },
     {
-      "avatar": "/assets/avatars/liam-hughes.jpg",
-      "name": "Liam Hughes",
+      "avatar": "/assets/avatars/vince-masuka.jpg",
+      "name": "Vince Masuka",
       "category": "Groceries",
       "date": "2025-04-06T18:20:33Z",
       "amount": 65.75,
       "recurring": false
     },
     {
-      "avatar": "/assets/avatars/lily-ramirez.jpg",
-      "name": "Lily Ramirez",
+      "avatar": "/assets/avatars/maria-laguerta.jpg",
+      "name": "Maria LaGuerta",
       "category": "General",
       "date": "2025-04-06T13:05:27Z",
       "amount": 50.0,
       "recurring": false
     },
     {
-      "avatar": "/assets/avatars/ethan-clark.jpg",
-      "name": "Ethan Clark",
+      "avatar": "/assets/avatars/james-doakes.jpg",
+      "name": "James Doakes",
       "category": "Dining Out",
       "date": "2025-04-05T20:15:59Z",
       "amount": -32.5,
       "recurring": false
     },
     {
-      "avatar": "/assets/avatars/rina-sato.jpg",
-      "name": "Rina Sato",
+      "avatar": "/assets/avatars/hannah-mckay.jpg",
+      "name": "Hannah McKay",
       "category": "Entertainment",
       "date": "2025-04-05T09:15:32Z",
       "amount": -10.0,
       "recurring": false
     },
     {
-      "avatar": "/assets/avatars/james-thompson.jpg",
-      "name": "James Thompson",
+      "avatar": "/assets/avatars/trinity-killer.jpg",
+      "name": "Trinity Killer",
       "category": "Bills",
       "date": "2025-04-04T13:40:46Z",
       "amount": -95.5,
       "recurring": false
     },
     {
-      "avatar": "/assets/avatars/ella-phillips.jpg",
-      "name": "Ella Phillips",
+      "avatar": "/assets/avatars/lumen-pierce.jpg",
+      "name": "Lumen Pierce",
       "category": "Dining Out",
       "date": "2025-04-06T18:05:59Z",
       "amount": -33.75,
       "recurring": false
     },
     {
-      "avatar": "/assets/avatars/yuna-kim.jpg",
-      "name": "Yuna Kim",
+      "avatar": "/assets/avatars/lila-west.jpg",
+      "name": "Lila West",
       "category": "Dining Out",
       "date": "2025-04-04T12:30:13Z",
       "amount": -27.5,
       "recurring": false
     },
     {
-      "avatar": "/assets/avatars/sofia-peterson.jpg",
-      "name": "Sofia Peterson",
+      "avatar": "/assets/avatars/joey-quinn.jpg",
+      "name": "Joey Quinn",
       "category": "Transportation",
       "date": "2025-04-05T08:55:27Z",
       "amount": -12.5,
       "recurring": false
     },
     {
-      "avatar": "/assets/avatars/mason-martinez.jpg",
-      "name": "Mason Martinez",
+      "avatar": "/assets/avatars/harrison-morgan.jpg",
+      "name": "Harrison Morgan",
       "category": "Lifestyle",
       "date": "2025-04-06T15:20:41Z",
       "amount": -35.25,
       "recurring": false
     },
     {
-      "avatar": "/assets/avatars/sebastian-cook.jpg",
-      "name": "Sebastian Cook",
+      "avatar": "/assets/avatars/dr-vogel.jpg",
+      "name": "Dr. Evelyn Vogel",
       "category": "Transportation",
       "date": "2025-04-06T11:45:55Z",
       "amount": -20.0,
       "recurring": false
     },
     {
-      "avatar": "/assets/avatars/william-harris.jpg",
-      "name": "William Harris",
+      "avatar": "/assets/avatars/isaac-sirko.jpg",
+      "name": "Isaac Sirko",
       "category": "General",
       "date": "2025-04-06T17:10:09Z",
       "amount": 20.0,
